@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://studies-knitting-auburn-fix.trycloudflare.com/vnc.html
+URL       : https://nick-customise-ref-obtain.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-07 01:49:42
+Created   : 2026-12-07 16:43:26
 =======================================================
