@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://infinite-dare-vatican-temp.trycloudflare.com/vnc.html
+URL       : https://jurisdiction-photography-universal-marketing.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-08 06:43:48
+Created   : 2026-12-08 21:49:03
 =======================================================
