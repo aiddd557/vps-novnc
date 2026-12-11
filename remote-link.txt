@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://addressed-equipment-nascar-argue.trycloudflare.com/vnc.html
+URL       : https://addressing-root-protected-goes.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-10 20:38:38
+Created   : 2026-12-11 13:56:29
 =======================================================
